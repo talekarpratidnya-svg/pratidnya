@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lottie Animation - Centered</title>
+  <style>
+    /* These styles will center the content */
+    html, body {
+      height: 100%; /* Make the body take up the full browser height */
+      margin: 0;     /* Remove default browser margins */
+      padding: 0;    /* Remove default browser padding */
+      display: flex; /* Use Flexbox for easy centering */
+      justify-content: center; /* Center horizontally */
+      align-items: center;     /* Center vertically */
+      background-color: #f4f4f4; /* Optional: A light background color */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- This script loads the Lottie player -->
+  <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js" type="module"></script>
+
+  <!-- This is your Lottie animation element -->
+  <dotlottie-wc 
+    src="https://lottie.host/0bdb4f93-5172-47f7-bef3-9678f36ddd00/bP304USAxF.lottie" 
+    style="width: 300px; height: 300px;" 
+    speed="1" 
+    autoplay 
+    loop>
+  </dotlottie-wc>
+
+  <!-- Sign Up Button -->
+  <div style="text-align: center; margin-top: 30px;">
+    <a href="signup.html" style="display: inline-block; padding: 15px 30px; background-color: #3498db; color: white; text-decoration: none; border-radius: 5px; font-size: 18px; font-weight: bold; box-shadow: 0 4px 6px rgba(0,0,0,0.1); transition: all 0.3s ease;">click</a>
+  </div>
+
+</body>
+</html>
